@@ -1,7 +1,3 @@
-<div align="center">
-
-<img src="assets/datagustha-logo.png" alt="DataGustha" width="720" />
-
 # Olá 👋, eu sou o Gustha
 
 **🧱 Engenharia de Dados & IA**
